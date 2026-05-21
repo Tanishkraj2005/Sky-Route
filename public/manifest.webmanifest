@@ -1,0 +1,21 @@
+{
+  "name": "SkyRoute - Flights, Hotels & Holidays",
+  "short_name": "SkyRoute",
+  "description": "Book cheap flights, hotels and holiday packages at the best prices",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a1a",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle"],
+  "lang": "en-IN",
+  "dir": "ltr"
+}

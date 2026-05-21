@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# Private pages - do not index
+Disallow: /dashboard/
+Disallow: /login/
+Disallow: /register/
+Disallow: /wishlist/
+Disallow: /flights/book/
+Disallow: /hotels/book/
+Disallow: /trains/book/
+Disallow: /buses/book/
+Disallow: /cabs/book/
+Disallow: /holidays/book/
+
+# Allow all public pages
+Allow: /flights
+Allow: /flights/search
+Allow: /hotels
+Allow: /hotels/search
+Allow: /trains
+Allow: /buses
+Allow: /cabs
+Allow: /holidays
+Allow: /destinations
+Allow: /blog
+Allow: /offers
+
+# Sitemap location
+Sitemap: https://skyroute.in/sitemap.xml
